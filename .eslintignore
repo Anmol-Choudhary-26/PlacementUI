@@ -1,0 +1,4 @@
+dist/*
+src/assets
+public
+serviceWorker.js

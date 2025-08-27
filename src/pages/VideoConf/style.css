@@ -1,0 +1,67 @@
+.meetingBody{
+    width: 100vw;
+    height: 100vh;
+    background-color: rgb(199, 232, 252);
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+.bottomButtons{
+    background-color: azure;
+    padding: 0.5% 2%;
+    /* width: max-content; */
+    margin-top: auto;
+    margin-bottom: 1%;
+    z-index: 1;
+}
+button{
+    margin: 0% 3%;
+}
+#user1{
+    position: absolute;
+    top: 5%;
+    left: 5%;
+    right: 5%;
+    bottom: 5%;
+    z-index: 0;
+    padding: 5%;
+    background-color: aliceblue;
+    text-align: center;
+    justify-content: center;
+    border-radius: 1%;
+    border-color: black;
+    border-width: 0.1cm;
+}
+#user2{
+    position: absolute;
+    bottom: 3%;
+    right: 3%;
+    max-width: 30%;
+    max-height: 30%;
+    background-color: cadetblue;
+    padding: 3%;
+    border-radius: 5%;
+    border-color: black;
+    border-width: 0.05cm;
+}
+.image{
+    border-radius: 50%;
+    max-width: 30%;
+    max-height: 30%;
+    align-self: center;
+    margin: auto;
+    margin-top: auto;
+}
+.username{
+    color: black;
+    margin-top: 7%;
+}
+#muteBt, #videoBt{
+    color: rgb(0, 128, 255);
+    font-size: 0.6cm;
+}
+#endMeetBt{
+    color: red;
+    font-size: 0.6cm;
+}
